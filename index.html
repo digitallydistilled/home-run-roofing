@@ -18,6 +18,7 @@
 <meta property="og:description" content="A new roofing company built on Louis Marino's 20+ years of hands-on experience. Serving Tampa Bay and surrounding counties, FL.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://homerunroofingusa.com/ChatGPT%20Image%20Dec%204%202026%2001_49_19%20PM.png">
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230b2545'/><path d='M8 36 32 14l24 22' fill='none' stroke='%23d62828' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M16 34v18h32V34' fill='%23f7f3e8'/></svg>">
 
@@ -202,14 +203,11 @@
     border:5px solid #fff;
   }
   .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
-  /* shown automatically if louis.jpg is missing */
-  .photo .ph{
-    position:absolute;inset:0;display:flex;flex-direction:column;
-    align-items:center;justify-content:center;gap:14px;color:var(--cream);
-    text-align:center;padding:20px;
-  }
-  .photo .ph svg{width:96px;height:auto;opacity:.95}
-  .photo .ph span{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  /* company logo shows until louis.jpg exists */
+  .photo .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .photo-cap .cap-louis{display:none}
+  .has-photo .photo-cap .cap-louis{display:block}
+  .has-photo .photo-cap .cap-logo{display:none}
   .photo-cap{margin-top:14px;text-align:center;line-height:1.3}
   .photo-cap b{display:block;font-size:1.05rem}
   .photo-cap span{font-size:.86rem;color:var(--ink-soft)}
@@ -317,6 +315,8 @@
 <!-- HERO (navy) -->
 <section class="hero" id="top">
   <div class="wrap">
+    <div class="badge">Open for Business</div>
+
     <h1>Home Run<span>Roofing &amp; Repair USA</span></h1>
 
     <p class="tagline">
@@ -350,20 +350,14 @@
         <figure>
           <div class="photo">
             <!-- Placeholder shows automatically until louis.jpg is added to the same folder as this file -->
-            <div class="ph" aria-hidden="true">
-              <svg viewBox="0 0 120 110">
-                <path d="M8 56 60 12l52 44" fill="none" stroke="#d62828" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M24 56h72v10L60 100 24 66z" fill="#f7f3e8"/>
-                <path d="M42 70h36" stroke="#0b2545" stroke-width="5" stroke-linecap="round"/>
-                <circle cx="60" cy="42" r="7" fill="#f7f3e8"/>
-              </svg>
-              <span>Louis Marino</span>
-            </div>
-            <img src="louis.jpg" width="800" height="1000" alt="Louis Marino, owner of Home Run Roofing and Repair USA" onerror="this.remove()">
+            <img class="ph" src="ChatGPT%20Image%20Dec%204%202026%2001_49_19%20PM.png" width="1160" height="1355" loading="lazy" decoding="async" alt="Home Run Roofing and Repair USA logo: Roofs That Go the Distance">
+            <img src="louis.jpg" width="800" height="1000" alt="Louis Marino, owner of Home Run Roofing and Repair USA" onload="this.closest('figure').classList.add('has-photo')" onerror="this.remove()">
           </div>
           <figcaption class="photo-cap">
-            <b>Louis Marino</b>
-            <span>Owner &middot; 20+ years roofing Tampa Bay</span>
+            <b class="cap-logo">Home Run Roofing and Repair USA</b>
+            <span class="cap-logo">Tampa Bay, Florida</span>
+            <b class="cap-louis">Louis Marino</b>
+            <span class="cap-louis">Owner &middot; 20+ years roofing Tampa Bay</span>
           </figcaption>
         </figure>
       </div>
