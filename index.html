@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home Run Roofing USA | Roofing in Tampa &amp; Tampa Bay, FL | Coming Soon</title>
-<meta name="description" content="Home Run Roofing USA is a new, newly licensed roofing company led by Louis Marino, a roofer with 20+ years of hands-on experience. Roof analysis, repair and replacement, plus expert diagnosis of gutter, masonry and exterior issues. Serving Tampa and Hillsborough, Pinellas, Pasco, Hernando, Citrus, Polk and Manatee counties, FL.">
+<title>Home Run Roofing and Repair USA | Roofing in Tampa &amp; Tampa Bay, FL | Coming Soon</title>
+<meta name="description" content="Home Run Roofing and Repair USA is a new, licensed (FL Certified Roofing Contractor CCC1338166) roofing company led by Louis Marino, a roofer with 20+ years of hands-on experience. Roof analysis, repair and replacement, plus expert diagnosis of gutter, masonry and exterior issues. Serving Tampa and Hillsborough, Pinellas, Pasco, Hernando, Citrus, Polk and Manatee counties, FL.">
 <meta name="theme-color" content="#081a33">
 
 <!-- Geo tags -->
@@ -14,7 +14,7 @@
 <meta name="ICBM" content="27.9506, -82.4572">
 
 <!-- Social sharing -->
-<meta property="og:title" content="Home Run Roofing USA | Coming Soon">
+<meta property="og:title" content="Home Run Roofing and Repair USA | Coming Soon">
 <meta property="og:description" content="A new roofing company built on Louis Marino's 20+ years of hands-on experience. Serving Tampa Bay and surrounding counties, FL.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
@@ -26,9 +26,12 @@
 {
   "@context": "https://schema.org",
   "@type": "RoofingContractor",
-  "name": "Home Run Roofing USA",
+  "name": "Home Run Roofing and Repair USA",
+  "legalName": "Home Run Roofing and Repair USA Inc.",
+  "identifier": {"@type": "PropertyValue", "name": "Florida Certified Roofing Contractor License", "value": "CCC1338166"},
   "description": "New roofing company led by Louis Marino, a roofer with 20+ years of hands-on experience in the Tampa Bay area.",
   "telephone": "+1-813-500-7121",
+  "email": "louis@homerunroofingusa.com",
   "founder": {
     "@type": "Person",
     "name": "Louis Marino",
@@ -95,6 +98,7 @@
     padding:16px 32px;border-radius:12px;font-size:1.05rem;
     transition:transform .15s ease, background .15s ease, box-shadow .15s ease;
   }
+  .btn{white-space:nowrap}
   .btn svg{width:20px;height:20px;flex:none}
   .btn:hover{transform:translateY(-2px)}
   .btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px rgba(214,40,40,.35)}
@@ -103,6 +107,13 @@
   .btn-cream:hover{background:#fff}
   .btn-sm{padding:10px 18px;font-size:.92rem;border-radius:999px;box-shadow:none}
   .btn-sm svg{width:17px;height:17px}
+
+  .btn-ghost{background:transparent;color:var(--cream);border:2px solid rgba(247,243,232,.5)}
+  .btn-ghost:hover{background:rgba(247,243,232,.12);border-color:var(--cream)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .bar-actions{display:flex;align-items:center;gap:10px}
+  .btn-sm.btn-ghost{padding:8px 16px}
+  .foot-mail{color:var(--cream);text-decoration:underline;text-underline-offset:3px}
 
   /* ---------- Sticky top bar ---------- */
   .top{
@@ -152,13 +163,14 @@
     font-size:clamp(2.5rem,7.5vw,5rem);
     line-height:1.02;font-weight:900;letter-spacing:-.02em;text-transform:uppercase;
   }
-  h1 span{color:var(--red);display:block}
+  h1 span{color:var(--red);display:block;font-size:.7em;line-height:1.08;margin-top:.08em}
   .tagline{
     margin-top:22px;max-width:640px;
     font-size:clamp(1.05rem,2.4vw,1.28rem);line-height:1.55;color:var(--muted);
   }
   .tagline strong{color:var(--cream)}
   .hero-cta{margin-top:32px}
+  .license-line{margin-top:30px;display:inline-block;padding:9px 18px;border:1px solid rgba(247,243,232,.28);border-radius:999px;background:rgba(255,255,255,.06);color:var(--cream);font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
   .stats{margin-top:40px;display:flex;gap:44px;flex-wrap:wrap;justify-content:center}
   .stat b{display:block;font-size:2rem;font-weight:900;color:var(--cream)}
   .stat b em{color:var(--red);font-style:normal}
@@ -258,9 +270,18 @@
   }
   @media (max-width:560px){
     .call-top .full{display:none}
+    .mail-top .full{display:none}
+    .btn-sm.btn-ghost{padding:9px 11px}
+    .btn-row{flex-direction:column;align-items:stretch}
+    .btn-row .btn{width:100%}
+    .bar-actions{gap:8px}
     .call-top .short{display:inline}
-    .brand{font-size:.74rem}
-    .stats{gap:26px}
+    .brand{font-size:.68rem;line-height:1.2;gap:8px}
+    .brand svg{width:30px}
+    .btn-sm{padding:9px 14px}
+    .stats{gap:18px;flex-wrap:nowrap}
+    .stat b{font-size:1.5rem}
+    .stat span{font-size:.64rem;letter-spacing:.08em}
     .hero{padding:56px 0 108px}
   }
   @media (prefers-reduced-motion:no-preference){
@@ -276,20 +297,20 @@
 <!-- Call button lives in the top bar so it's always one tap away -->
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Home Run Roofing USA">
+    <a class="brand" href="#top" aria-label="Home Run Roofing and Repair USA">
       <svg viewBox="0 0 120 110" aria-hidden="true">
         <path d="M8 56 60 12l52 44" fill="none" stroke="#d62828" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M24 56h72v10L60 100 24 66z" fill="#f7f3e8"/>
         <path d="M42 70h36" stroke="#0b2545" stroke-width="5" stroke-linecap="round"/>
         <circle cx="60" cy="42" r="7" fill="#f7f3e8"/>
       </svg>
-      <span>Home Run Roofing USA</span>
+      <span>Home Run Roofing &amp; Repair USA</span>
     </a>
-    <a class="btn btn-red btn-sm call-top" href="tel:+18135007121">
+    <div class="bar-actions"><a class="btn btn-ghost btn-sm mail-top" href="mailto:louis@homerunroofingusa.com?subject=Roofing%20question" aria-label="Email Louis"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg><span class="full">Email Louis</span></a><a class="btn btn-red btn-sm call-top" href="tel:+18135007121">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
       <span class="full">Call Louis: (813) 500-7121</span>
       <span class="short">Call Louis</span>
-    </a>
+    </a></div>
   </div>
 </header>
 
@@ -298,7 +319,7 @@
   <div class="wrap">
     <div class="badge">Coming Soon</div>
 
-    <h1>Home Run<span>Roofing USA</span></h1>
+    <h1>Home Run<span>Roofing &amp; Repair USA</span></h1>
 
     <p class="tagline">
       Led by <strong>Louis Marino</strong>: <strong>20+ years on Tampa Bay roofs</strong>,
@@ -307,17 +328,19 @@
     </p>
 
     <div class="hero-cta">
-      <a class="btn btn-red" href="tel:+18135007121">
+      <div class="btn-row"><a class="btn btn-red" href="tel:+18135007121">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
         Call Louis: (813) 500-7121
-      </a>
+      </a><a class="btn btn-ghost" href="mailto:louis@homerunroofingusa.com?subject=Roofing%20question"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>Email Louis</a></div>
     </div>
 
     <div class="stats">
       <div class="stat"><b>20<em>+</em></b><span>Years on the Roof</span></div>
-      <div class="stat"><b>Newly</b><span>Licensed</span></div>
+      <div class="stat"><b>Licensed</b><span>State Certified</span></div>
       <div class="stat"><b>Tampa</b><span>Based</span></div>
     </div>
+
+    <p class="license-line">Florida Certified Roofing Contractor &middot; License #CCC1338166</p>
   </div>
 </section>
 
@@ -338,7 +361,7 @@
               </svg>
               <span>Louis Marino</span>
             </div>
-            <img src="louis.jpg" width="800" height="1000" alt="Louis Marino, owner of Home Run Roofing USA" onerror="this.remove()">
+            <img src="louis.jpg" width="800" height="1000" alt="Louis Marino, owner of Home Run Roofing and Repair USA" onerror="this.remove()">
           </div>
           <figcaption class="photo-cap">
             <b>Louis Marino</b>
@@ -351,7 +374,7 @@
         <p class="eyebrow">New company. Seasoned roofer.</p>
         <h2 id="meet-louis">The company is new. The experience isn't.</h2>
         <p>
-          Home Run Roofing USA is just getting started, but <strong>Louis Marino has been
+          Home Run Roofing and Repair USA is just getting started, but <strong>Louis Marino has been
           roofing in Tampa Bay for more than 20 years</strong>. He has seen what holds up
           under Florida sun, storms and hurricane season, and what doesn't.
         </p>
@@ -428,10 +451,10 @@
       <div class="inline-cta">
         <p>Not sure what's going on with your roof?
           <span>Call Louis and get a straight answer.</span></p>
-        <a class="btn btn-red" href="tel:+18135007121">
+        <div class="btn-row"><a class="btn btn-red" href="tel:+18135007121">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
           Call (813) 500-7121
-        </a>
+        </a><a class="btn btn-ghost" href="mailto:louis@homerunroofingusa.com?subject=Roofing%20question"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>Email Louis</a></div>
       </div>
     </div>
   </section>
@@ -443,7 +466,7 @@
         <p class="eyebrow">Service Area</p>
         <h2 id="service-area">Based in Tampa. Serving the whole Bay area.</h2>
         <p>
-          Louis lives in Tampa (Hillsborough County), and Home Run Roofing USA serves
+          Louis lives in Tampa (Hillsborough County), and Home Run Roofing and Repair USA serves
           homeowners and businesses across the surrounding counties as well.
         </p>
       </div>
@@ -483,16 +506,18 @@
         Whether it's a leak, an aging roof, or something that just doesn't look right,
         Louis will give you a straight answer and point you in the right direction.
       </p>
-      <a class="btn btn-cream" href="tel:+18135007121">
+      <div class="btn-row"><a class="btn btn-cream" href="tel:+18135007121">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
         Call Louis: (813) 500-7121
-      </a>
+      </a><a class="btn btn-ghost" href="mailto:louis@homerunroofingusa.com?subject=Roofing%20question"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>Email Louis</a></div>
     </div>
   </section>
 </main>
 
 <footer>
-  &copy; <span id="y">2026</span> Home Run Roofing USA &middot; Tampa Bay, Florida
+  &copy; <span id="y">2026</span> Home Run Roofing and Repair USA Inc. &middot; Tampa Bay, Florida<br>
+  Florida Certified Roofing Contractor &middot; License #CCC1338166<br>
+  <a class="foot-mail" href="mailto:louis@homerunroofingusa.com">louis@homerunroofingusa.com</a> &middot; <a class="foot-mail" href="tel:+18135007121">(813) 500-7121</a>
 </footer>
 <script>document.getElementById("y").textContent=new Date().getFullYear();</script>
 </body>
